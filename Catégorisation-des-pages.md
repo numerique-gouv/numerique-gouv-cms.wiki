@@ -1,5 +1,11 @@
 # Les différentes catégorisations possibles 
 
+## Dans le CMS les catégories sont représentées par 4 paniers
+* DNUMS = grands domaines d'actions
+* Format = types 
+* Thématiques numériques = tags
+* Ecosystème DINUM = tags DINUM
+
 ## DNUMs (nom ministère)
 * Intérieur
 * Outre-mer
@@ -107,8 +113,3 @@
 * Agence nationale de la cohésion des territoires (ANCT)
 * VivaTech
 
-## Dans le CMS les catégories sont représentées par 4 paniers
-DNUMS = grands domaines d'actions
-Format = types 
-Thématiques numériques = tags
-Ecosystème DINUM = tags DINUM
