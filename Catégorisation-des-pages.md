@@ -102,7 +102,6 @@
 * Message instantanée de l’État
 * Campus du numérique public
 * Egalité/diversité
-
 * France Nation Verte
 * Institut national de l’information géographique et forestière (IGN)
 * Agence nationale de la cohésion des territoires (ANCT)
