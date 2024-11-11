@@ -3,7 +3,7 @@
 ## Un seul bouton
 ```html
 <a htef="https://www.numerique.gouv.fr/" class="fr-btn fr-btn--secondary">
-    texte du lien
+  texte du lien
 </a>
 ```
 
