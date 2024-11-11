@@ -7,7 +7,7 @@
 </a>
 ```
 
-## Groupe de boutons en html
+## Groupe de boutons
 
 ```html
 <ul class="fr-btns-group fr-btns-group--inline-lg ">
